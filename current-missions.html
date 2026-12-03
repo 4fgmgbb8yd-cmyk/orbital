@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ORBITAL: Current Missions</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,600;0,700;1,800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <a class="logo" href="index.html">
+      <img src="assets/tsa-2026-orbital-logo.png" alt="ORBITAL: The Next Space Race" width="1350" height="377">
+    </a>
+
+    <nav aria-label="Main navigation">
+      <ul class="nav-list">
+        <li><a class="nav-link" href="index.html">Home</a></li>
+
+        <li class="dropdown">
+          <button class="nav-link dropdown-toggle is-active" aria-expanded="false" aria-controls="mission-menu">
+             Missions
+            <img src="assets/tsa-2026-icon-chevron.svg" alt="" width="12" height="12">
+          </button>
+          <ul class="dropdown-menu" id="mission-menu">
+            <li><a href="current-missions.html" aria-current="page">Current Missions</a></li>
+            <li><a href="past-missions.html">Past Missions</a></li>
+            <li><a href="future-missions.html">Future Missions</a></li>
+          </ul>
+        </li>
+
+        <li><a class="nav-link" href="meet-the-crew.html">Meet the Crew</a></li>
+        <li><a class="nav-link" href="how-we-got-here.html">How We Got Here</a></li>
+        <li><a class="nav-link" href="mission-academy.html">Mission Academy</a></li>
+        <li><a class="nav-link" href="references.html">References</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main" class="crew-page">
+    <div class="crew-wrap">
+
+      <!-- Page title: same layout as the Meet the Crew title -->
+      <section class="crew-intro" aria-labelledby="page-title">
+        <div>
+          <span class="crew-tag">Our Mission</span>
+          <h1 id="page-title">Dawn One</h1>
+        </div>
+        <p class="crew-intro-text mission-tagline">ORBITAL Mars Expedition</p>
+      </section>
+
+      <!-- Links that jump down to each section -->
+      <nav class="team-links" aria-label="Sections on this page">
+        <ul>
+          <li><a href="#crew-transportation">Crew Transportation</a></li>
+          <li><a href="#study-exploration">Study and Exploration</a></li>
+          <li><a href="#technology">Technology</a></li>
+          <li><a href="#mars-base">Mars Base</a></li>
+        </ul>
+      </nav>
+
+      <div class="mission-layout">
+
+        <!-- Rocket drawing on the left -->
+        <figure class="mission-art">
+          <img src="assets/tsa-orbital-current-mission.png"
+               alt="A drawing of the ORBITAL rocket blasting off. It is white with an orange stripe. Fire comes out of its three engines.">
+        </figure>
+
+        <div class="mission-sections">
+
+          <!-- ===== Mission Overview (bigger, bolder text) ===== -->
+          <section class="mission-block mission-block-lead" id="mission-overview" aria-labelledby="mission-overview-title">
+            <h2 id="mission-overview-title">Mission Overview</h2>
+            <div class="mission-block-body">
+              <p>Here at ORBITAL we have a goal, and that goal is to land on Mars, and the mission to Mars will be known as Dawn One. But our goal is not just to land on Mars, we have objectives for this mission that we strive to complete. ORBITAL will safely transport a crew of four to Mars and back. Our crew will study and explore Mars’s surface and crust. We at ORBITAL will create and advance technology for space travel and everyday life. And to use the collected data to support future missions in our solar system and establish a permanent base on Mars.</p>
+            </div>
+          </section>
+
+          <!-- ===== CREW TRANSPORTATION ===== -->
+          <section class="mission-block" id="crew-transportation" aria-labelledby="crew-transportation-title">
+            <h2 id="crew-transportation-title">Crew Transportation</h2>
+            <div class="mission-block-body">
+              <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p>
+            </div>
+          </section>
+          <!-- ===== END CREW TRANSPORTATION ===== -->
+
+          <!-- ===== STUDY AND EXPLORATION ===== -->
+          <section class="mission-block" id="crew-transportation" aria-labelledby="crew-transportation-title">
+            <h2 id="crew-transportation-title">Study and Exploration</h2>
+            <div class="mission-block-body">
+              <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p>
+            </div>
+          </section>
+          <!-- ===== END STUDY AND EXPLORATION ===== -->          
+
+          <!-- ===== TECHNOLOGY ===== -->
+          <section class="mission-block" id="technology" aria-labelledby="technology-title">
+            <h2 id="technology-title">Technology</h2>
+            <div class="mission-block-body">
+              <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p>
+            </div>
+          </section>
+          <!-- ===== END TECHNOLOGY ===== -->          
+
+          <!-- ===== MARS BASE ===== -->
+          <section class="mission-block" id="mars-base" aria-labelledby="mars-base-title">
+            <h2 id="mars-base-title">Mars Base</h2>
+            <div class="mission-block-body">
+              <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p>
+            </div>
+          </section>
+          <!-- ===== END MARS BASE ===== -->          
+
+
+
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
