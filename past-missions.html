@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ORBITAL: Past Missions</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,600;0,700;1,800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <a class="logo" href="index.html">
+      <img src="assets/tsa-2026-orbital-logo.png" alt="ORBITAL: The Next Space Race" width="1350" height="377">
+    </a>
+
+    <nav aria-label="Main navigation">
+      <ul class="nav-list">
+        <li><a class="nav-link" href="index.html">Home</a></li>
+        <li class="dropdown">
+<button class="nav-link dropdown-toggle is-active" aria-expanded="false" aria-controls="mission-menu">
+             Missions
+            <img src="assets/tsa-2026-icon-chevron.svg" alt="" width="12" height="12">
+          </button>
+          <ul class="dropdown-menu" id="mission-menu">
+            <li><a href="current-missions.html">Current Missions</a></li>
+            <li><a href="past-missions.html">Past Missions</a></li>
+          </ul>
+        </li>
+
+        <li><a class="nav-link" href="meet-the-crew.html">Meet the Crew</a></li>
+        <li><a class="nav-link" href="how-we-got-here.html">How We Got Here</a></li>
+                <li><a class="nav-link" href="gear-and-software.html">Gear & Software</a></li>
+        <li><a class="nav-link" href="references.html">References</a></li>
+      </ul>
+          </nav>
+  </header>
+
+   <main id="main" class="crew-page">
+    <div class="crew-wrap">
+
+      <!-- Page title -->
+      <section class="crew-intro" aria-labelledby="page-title">
+        <div>
+          <span class="crew-tag">Our History</span>
+          <h1 id="page-title">Past Missions</h1>
+        </div>
+        <p class="crew-intro-text mission-tagline">ORBITAL Legacy Missions</p>
+      </section>
+
+      <!-- Links that jump down to each mission -->
+      <nav class="team-links" aria-label="Missions on this page">
+        <ul>
+          <li><a href="#apollo-11"> Mission Lorem ipsum 1</a></li>
+          <li><a href="#viking-1"> Mission Lorem ipsum 2</a></li>
+          <li><a href="#shuttle-columbia">Mission Lorem ipsum 3</a></li>
+          <li><a href="#hubble">Mission Lorem ipsum 4</a></li>
+        </ul>
+      </nav>
+
+      <div class="past-list">
+
+        <!-- ===== COPY BLOCK: one past mission ===== -->
+        <section class="mission-block" id="apollo-11" aria-labelledby="apollo-11-title">
+          <h2 id="apollo-11-title">Mission Lorem ipsum 1</h2>
+          <div class="mission-block-body past-body">
+                      <div class="past-photo past-placeholder" role="img" aria-label="Photo coming soon">
+              <span>Photo coming soon</span>
+            </div>
+            <div class="past-text">
+              <h3>Mission Lorem ipsum 1</h3>
+              <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+            </div>
+          </div>
+        </section>
+        <!-- ===== END COPY BLOCK ===== -->
+
+        <section class="mission-block" id="viking-1" aria-labelledby="viking-1-title">
+          <h2 id="viking-1-title">Mission Lorem ipsum 2</h2>
+          <div class="mission-block-body past-body flip">
+                       <div class="past-photo past-placeholder" role="img" aria-label="Photo coming soon">
+              <span>Photo coming soon</span>
+            </div>
+            <div class="past-text">
+              <h3>Mission Lorem ipsum 2</h3>
+              <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="mission-block" id="shuttle-columbia" aria-labelledby="shuttle-columbia-title">
+          <h2 id="shuttle-columbia-title">Mission Lorem ipsum 3</h2>
+          <div class="mission-block-body past-body">
+                      <div class="past-photo past-placeholder" role="img" aria-label="Photo coming soon">
+              <span>Photo coming soon</span>
+            </div>
+            <div class="past-text">
+              <h3>Mission Lorem ipsum 3</h3>
+              <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="mission-block" id="hubble" aria-labelledby="hubble-title">
+          <h2 id="hubble-title">Mission Lorem ipsum 4</h2>
+          <div class="mission-block-body past-body flip">
+                        <div class="past-photo past-placeholder" role="img" aria-label="Photo coming soon">
+              <span>Photo coming soon</span>
+            </div>
+            <div class="past-text">
+              <h3>Mission Lorem ipsum 4</h3>
+              <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+            </div>
+          </div>
+        </section>
+
+      </div>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
