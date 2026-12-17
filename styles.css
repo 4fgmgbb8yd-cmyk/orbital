@@ -560,8 +560,8 @@ html {
 /* ---------- Person card (always 225px tall) ---------- */
 .person {
   display: grid;
-  grid-template-columns: 1fr 1.15fr;
-  height: 225px;
+    grid-template-columns: 1.7fr 1fr;
+    min-height: 332px;
   overflow: hidden;
   border: 3px solid var(--white);
   border-radius: 12px;
@@ -631,7 +631,7 @@ html {
 }
 /* ---------- Flipped card: photo on the left, text on the right ---------- */
 .person.flip {
-  grid-template-columns: 1.15fr 1fr;
+    grid-template-columns: 1fr 1.7fr;
 }
 
 /* Move the photo into the first (left) column */
@@ -885,6 +885,7 @@ html {
 }
 
 /* Rocket drawing: stays in view while you scroll */
+/* Rocket drawing: stays in view while you scroll */
 .mission-art {
   position: sticky;
   top: 16px;
@@ -976,5 +977,293 @@ html {
   }
   .mission-block-body {
     padding: 32px 20px 20px;
+  }
+}/* ---------- Text block WITH a photo (same slanted photo as the crew cards) ---------- */
+.mission-block-body.has-photo {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  padding: 0;
+  overflow: hidden;
+}
+
+.mission-block-text {
+  padding: 36px 32px 24px;
+}
+
+.mission-block-body.has-photo .person-photo {
+  min-height: 240px;
+}
+
+.mission-block-body.has-photo .person-photo img {
+  object-position: center;
+}
+
+/* Flipped: photo on the left, text on the right */
+.mission-block-body.has-photo.flip {
+  grid-template-columns: 1fr 1.4fr;
+}
+
+.mission-block-body.has-photo.flip .person-photo {
+  order: -1;
+  clip-path: polygon(0 0, 100% 0, 86% 100%, 0 100%);
+}
+
+.mission-block-body.has-photo.flip .person-photo img {
+  clip-path: polygon(0 0, calc(100% - 6px) 0, calc(86% - 6px) 100%, 0 100%);
+}
+
+/* Flipped blocks: move the title pill to the right so it sits over the text */
+.mission-block.flip-title {
+  text-align: right;
+}
+
+.mission-block.flip-title .mission-block-body {
+  text-align: left;
+}
+
+/* Small screens: photo goes under the text, no slant */
+@media (max-width: 1100px) {
+  .mission-block-body.has-photo,
+  .mission-block-body.has-photo.flip {
+    grid-template-columns: 1fr;
+  }
+  .mission-block-body.has-photo .person-photo,
+  .mission-block-body.has-photo.flip .person-photo {
+    order: 0;
+       min-height: 0;
+    aspect-ratio: 4 / 3;
+    clip-path: none;
+  }
+  .mission-block-body.has-photo .person-photo img,
+  .mission-block-body.has-photo.flip .person-photo img {
+    clip-path: none;
+  }
+  .mission-block.flip-title {
+    text-align: left;
+  }
+}/* Keep the top part of a photo (for pictures where the faces are high up) */
+.mission-block-body.has-photo .photo-top img {
+  object-position: center 8%;
+}/* Photos where the face is low in the picture */
+.person-photo.face-low img {
+  object-position: center 78%;
+}/* Narrower photo space = more zoomed out (for close-up photos) */
+.person.flip.photo-narrow {
+  grid-template-columns: 1fr 2.6fr;
+}
+
+/* Photos where the face is near the middle */
+.person-photo.face-mid img {
+  object-position: center 45%;
+}/* Narrower photo space on a normal (non-flipped) card */
+.person.photo-narrow {
+  grid-template-columns: 2.6fr 1fr;
+}
+
+/* Photos where the face is a little below the middle */
+.person-photo.face-mid-low img {
+  object-position: center 58%;
+}/* Even narrower photo space (for very close-up photos), flipped card */
+.person.flip.photo-narrower {
+  grid-template-columns: 1fr 3.4fr;
+}
+
+/* Photos where the face is high up in the picture */
+.person-photo.face-high img {
+  object-position: center 25%;
+}/* Even narrower photo space (for very close-up photos), normal card */
+.person.photo-narrower {
+  grid-template-columns: 3.4fr 1fr;
+}/* Show the whole photo, nothing cut off (for wide photos next to long text) */
+.mission-block-body.has-photo.photo-whole .person-photo img {
+  object-fit: cover;
+  background: var(--cream);
+}
+/* Smaller text in the Technology block so the card fits the wide photo */
+.mission-block-body.photo-whole .mission-block-text p {
+  font-size: 0.94rem;
+}/* Home page: three crew photos side by side in the Meet the Crew card */
+.card-photos {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 3px;
+  aspect-ratio: 16 / 9;
+  background: var(--cream);
+}
+
+.card-photos img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 60%;
+}
+
+/* Each photo's face sits in a different spot, so aim each one */
+.card-photos img.crop-low {
+  object-position: center 95%;
+}
+
+.card-photos img.crop-high {
+  object-position: center 35%;
+}/* Home page: show the whole tall rocket sketch in a wide card */
+.card > img.card-sketch {
+  object-fit: contain;
+  background: #001934;
+}/* Home page: a card with two link buttons instead of one big link */
+.card-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.btn-small {
+  padding: 8px 14px;
+  font-size: 0.9rem;
+}
+
+.btn-outline {
+  background: transparent;
+  border-color: var(--navy);
+  color: var(--navy);
+}/* ---------- Home page: Missions card that opens a choice ---------- */
+.card-menu {
+  position: relative;
+  z-index: 5;
+  overflow: visible;
+  cursor: pointer;
+}
+
+.card-menu > img {
+  border-radius: 12px 12px 0 0;
+}
+
+.card-menu-button {
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+}
+
+.card-menu-button img {
+  transition: transform 200ms ease-in-out;
+}
+
+.card-choices {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 4px 16px 18px;
+  border-radius: 0 0 12px 12px;
+  background: var(--cream);
+  box-shadow: 0 8px 12px rgba(15, 42, 68, 0.2);
+}
+
+.card-menu.is-open {
+  border-radius: 12px 12px 0 0;
+}
+
+.card-menu.is-open .card-choices {
+  display: flex;
+}
+
+.card-menu.is-open .card-menu-button img {
+  transform: rotate(90deg);
+}/* ==========================================
+   PAST MISSIONS PAGE
+   Uses the Current Missions pill title and cream card
+   (.mission-block, .mission-block-body).
+   ========================================== */
+
+/* The stack of mission cards */
+.past-list {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+  padding-top: 24px;
+}
+
+/* Inside one card: photo | orange slash | text */
+.past-body {
+  display: grid;
+  grid-template-columns: 1fr 90px 1fr;
+  align-items: center;
+  padding: 36px 32px 24px;
+}
+
+.past-photo {
+  grid-column: 1;
+  grid-row: 1;
+  display: block;
+  width: 100%;
+  aspect-ratio: 2 / 1;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.past-text {
+  grid-column: 3;
+  grid-row: 1;
+}
+
+/* The orange slanted line between the photo and the text */
+.past-body::before {
+  content: "";
+  grid-column: 2;
+  grid-row: 1;
+  justify-self: center;
+  align-self: stretch;
+  width: 5px;
+  margin: -36px 0 -24px;
+  background: var(--orange);
+  transform: skewX(-15deg);
+}
+
+/* Flipped card: text on the left, photo on the right */
+.past-body.flip .past-photo {
+  grid-column: 3;
+}
+
+.past-body.flip .past-text {
+  grid-column: 1;
+}
+
+/* Mission name inside the card */
+.past-text h3 {
+  margin: 0 0 8px;
+  font-family: "Montserrat", Arial, sans-serif;
+  font-style: italic;
+  font-weight: 800;
+  font-size: clamp(1.5rem, 2.6vw, 2.2rem);
+  color: var(--navy);
+}
+
+.past-text p {
+  margin: 0;
+  font-size: 1.3rem;
+  line-height: 1.45;
+}
+
+/* Small screens: photo on top, text below, no slash */
+@media (max-width: 800px) {
+  .past-body {
+    grid-template-columns: 1fr;
+    gap: 16px;
+    padding: 32px 20px 20px;
+  }
+  .past-photo,
+  .past-text,
+  .past-body.flip .past-photo,
+  .past-body.flip .past-text {
+    grid-column: 1;
+    grid-row: auto;
+  }
+  .past-body::before {
+    display: none;
   }
 }
